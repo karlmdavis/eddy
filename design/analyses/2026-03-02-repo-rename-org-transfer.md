@@ -1,9 +1,11 @@
 # Repo Rename and GitHub Organization Transfer
 
 > **Note (2026-12-14):** This analysis is kept as written, as a historical record.
-> The repository has since been renamed again and moved back to a personal account:
->   it is now [`karlmdavis/eddy`](https://github.com/karlmdavis/eddy).
-> See [#56](https://github.com/karlmdavis/eddy/issues/56).
+> Its decision was carried out as `justdavis-family/justdavis`, and has since been reversed:
+>   the repository was transferred back to a personal account and renamed,
+>   and is now [`karlmdavis/eddy`](https://github.com/karlmdavis/eddy),
+>   with [@webdavis](https://github.com/webdavis) as a collaborator.
+> The rename is tracked in [#56](https://github.com/karlmdavis/eddy/issues/56).
 
 ## Goals
 

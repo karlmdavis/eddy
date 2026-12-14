@@ -25,8 +25,9 @@ def test_load_repos_org_wildcard(tmp_path: Path) -> None:
     config = tmp_path / "config.yaml"
     config.write_text("repos:\n  - org:example-org\n")
     result = load_repos(config, token=_TOKEN)
-    # The recorded org listing has at least the eddy repo
-    assert any(r["owner"] == "example-org" for r in result)
+    # The cassette is hand-maintained: a real recording with the org renamed to example-org,
+    # since the org it was recorded from no longer has repositories. Don't re-record it.
+    assert result == [RepoId(owner="example-org", name="eddy")]
 
 
 @pytest.mark.vcr
@@ -47,7 +48,7 @@ def test_load_repos_invalid_pattern_raises(tmp_path: Path) -> None:
 
 
 def test_load_repos_deduplication(tmp_path: Path) -> None:
-    """A repo appearing via wildcard and explicit entry is returned once."""
+    """A repo listed twice is returned once."""
     config = tmp_path / "config.yaml"
     config.write_text("repos:\n  - karlmdavis/eddy\n  - karlmdavis/eddy\n")
     result = load_repos(config, token="unused")
