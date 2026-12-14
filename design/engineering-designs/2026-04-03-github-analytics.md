@@ -37,7 +37,7 @@ Three components:
    an `asyncio.Semaphore` (default 20, matching the httpx keepalive pool).
    Exits 0 on full success, 1 if any per-repo/endpoint error occurred.
 
-2. **Data repository** (`justdavis-family/github-analytics-data`).
+2. **Data repository** (`karlmdavis/github-analytics-data`).
    Contains only NDJSON data files and generated README reports.
    Committed to by each collection run via a PAT-authenticated git push.
 
@@ -49,7 +49,7 @@ Three components:
 
 ## Data Model
 
-Repository: `justdavis-family/github-analytics-data`.
+Repository: `karlmdavis/github-analytics-data`.
 
 Directory structure: `{owner}/{repo}/{metric}.ndjson`.
 

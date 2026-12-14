@@ -1,5 +1,10 @@
 # Repo Rename and GitHub Organization Transfer
 
+> **Note (2026-12-14):** This analysis is kept as written, as a historical record.
+> The repository has since been renamed again and moved back to a personal account:
+>   it is now [`karlmdavis/eddy`](https://github.com/karlmdavis/eddy).
+> See [#56](https://github.com/karlmdavis/eddy/issues/56).
+
 ## Goals
 
 Contributions from family members such as [@webdavis](https://github.com/webdavis)

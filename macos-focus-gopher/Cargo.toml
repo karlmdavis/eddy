@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 description = "Per-user macOS helper that reports the current Focus / Do Not Disturb state over a local socket."
 license = "MIT"
-repository = "https://github.com/justdavis-family/justdavis"
+repository = "https://github.com/karlmdavis/eddy"
 publish = false
 default-run = "focus-gopherd"
 

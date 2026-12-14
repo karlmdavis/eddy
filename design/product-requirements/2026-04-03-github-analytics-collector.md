@@ -10,7 +10,7 @@ replaces: []
 engineering_designs:
   - 2026-04-03-github-analytics.md
 prs:
-  - https://github.com/justdavis-family/justdavis/pull/3
+  - https://github.com/karlmdavis/eddy/pull/3
 ---
 
 # GitHub Analytics Collector
@@ -34,7 +34,7 @@ As Karl, I want all my GitHub repository analytics automatically collected daily
 ### Data Collection
 
 - [x] All endpoints below are collected for every repo matching the configured allowlist.
-- [x] Data is stored as NDJSON in `justdavis-family/github-analytics-data`
+- [x] Data is stored as NDJSON in `karlmdavis/github-analytics-data`
         under `{owner}/{repo}/{metric}.ndjson`.
 - [x] Collection is idempotent: running twice on the same day produces no duplicate records.
 - [x] Per-repo failures do not prevent collection for other repos;
@@ -145,7 +145,7 @@ Contents in order (MermaidJS XY charts replace Vega-Lite SVGs):
 
 ### Implementation
 
-- [justdavis-family/justdavis#3](https://github.com/justdavis-family/justdavis/pull/3) —
+- [karlmdavis/eddy#3](https://github.com/karlmdavis/eddy/pull/3) —
     Initial implementation: Python package with asyncio/httpx collector,
     NDJSON writer with upsert semantics, Vega-Lite and Mermaid reporter,
     VCR-based test suite, and GitHub Actions scheduled workflow.

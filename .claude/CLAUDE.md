@@ -12,8 +12,9 @@ Use `CLAUDE.md` files to document general principles, workflows, and architectur
 
 ## What Is This Repository For?
 
-The `justdavis.git` repository is an open source monorepo
-  for the [@justdavis-family](https://github.com/justdavis-family/) org.
+The `eddy.git` repository is an open source monorepo
+  for the Davis family ([@karlmdavis](https://github.com/karlmdavis),
+  [@webdavis](https://github.com/webdavis), & co).
 It consolidates open source projects to share infrastructure
   (documentation, build tooling, agent instructions, CI/CD)
   rather than spinning up a new repository for each project.

@@ -23,7 +23,7 @@ The system runs entirely on GitHub-managed infrastructure,
 - Collection failures are surfaced via email within 24 hours.
 - Any tracked repository's analytics history is queryable with standard CLI tools
     (`jq`, `grep`) on macOS and Linux without additional tooling.
-- Visiting `github.com/justdavis-family/github-analytics-data` shows
+- Visiting `github.com/karlmdavis/github-analytics-data` shows
     a formatted summary of all tracked repositories without requiring any local tooling.
 
 ## Requirements
