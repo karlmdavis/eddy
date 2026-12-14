@@ -57,8 +57,8 @@ As the maintainer of either repository,
 
 ### The Confirmation Is the Tool's
 
-- [ ] When the working repository is `justdavis` and a unit's content comes from
-        `justdavis-private`, the tool shows the unit's complete diff and creates nothing for it until
+- [ ] When the working repository is `eddy` and a unit's content comes from
+        `whitewater`, the tool shows the unit's complete diff and creates nothing for it until
         the maintainer confirms that content is safe to publish;
         nothing the agent wrote in the unit substitutes for that confirmation,
         and no option skips it.
@@ -76,7 +76,7 @@ As the maintainer of either repository,
 ### Vision
 
 - [Shared Content in Lockstep across Two Repositories](../product-vision/2026-09-04-design-process-sync.md) —
-    A pull request opened against `justdavis` is a publication, not a review step.
+    A pull request opened against `eddy` is a publication, not a review step.
 
 ### Engineering Design
 

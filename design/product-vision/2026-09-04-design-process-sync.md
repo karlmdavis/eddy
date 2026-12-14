@@ -15,12 +15,12 @@ Copying is expensive, so drift is the default.
 Once two copies have diverged, the next sync is a merge rather than a copy,
   which is more expensive still, so it is deferred longer.
 
-The first instance is Karl's two monorepos: `justdavis`, which is public, and `justdavis-private`.
+The first instance is Karl's two monorepos: `eddy`, which is public, and `whitewater`.
 The private one adopted the public one's infrastructure by hand in April 2026, in one direction,
   and the two have diverged since.
 As the [divergence inventory](../analyses/2026-09-04-process-divergence-inventory.md) records,
-  `justdavis` has merged six process-only pull requests that never reached `justdavis-private`,
-  and `justdavis-private` has made corrections to content that originated in `justdavis`
+  `eddy` has merged six process-only pull requests that never reached `whitewater`,
+  and `whitewater` has made corrections to content that originated in `eddy`
   — a spelling fix, a stale term in a review prompt, a missing engineering principle —
   that never came back.
 A fix that was already found is found again, or never made,
@@ -36,8 +36,8 @@ A change to shared content merged in either repository is as easy to make in the
 
 The first use case is infrastructure.
 The agent instructions, the broad strokes of the `mise` build and the git hooks,
-  the CI infrastructure, the design process, and sundry related items in `justdavis` and
-  `justdavis-private` should stay in sync,
+  the CI infrastructure, the design process, and sundry related items in `eddy` and
+  `whitewater` should stay in sync,
   so that an addition, a refinement, or a fix made in one is as easy as pie to make in the other.
 Nothing about the approach is particular to infrastructure, though;
   any content two repositories share by lineage and by purpose is a candidate.
@@ -95,8 +95,8 @@ The work Lockstep removes is the finding, the copying, and the explaining, not t
 
 ### Public Stays Safe
 
-- A pull request opened against `justdavis` is a publication, not a review step.
-  Nothing authored in `justdavis-private` is pushed there until the maintainer has seen that exact
+- A pull request opened against `eddy` is a publication, not a review step.
+  Nothing authored in `whitewater` is pushed there until the maintainer has seen that exact
     content and confirmed it is safe to publish.
   An agent's judgment that a change is "only infrastructure" is never a substitute for that
     confirmation, however plausible the judgment.

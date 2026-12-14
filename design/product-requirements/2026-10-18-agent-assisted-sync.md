@@ -31,7 +31,7 @@ This is deliberately the whole use case in one step.
 Later requirements add deterministic tools where real use shows the agent to be slow, costly,
   or unreliable; this one establishes what real use looks like.
 
-The two repositories today are `justdavis` and `justdavis-private`,
+The two repositories today are `eddy` and `whitewater`,
   and their shared content is their infrastructure:
   the agent instructions, the design process and its skill, the engineering principles,
   the `.github/` templates and workflows,
@@ -83,7 +83,7 @@ As the maintainer of either repository,
 
 - [ ] Before creating anything, the skill shows the maintainer every branch and pull request it is
         about to create, with its content; creating them is the maintainer's explicit choice.
-- [ ] When the working repository is `justdavis` and the content comes from `justdavis-private`,
+- [ ] When the working repository is `eddy` and the content comes from `whitewater`,
         the skill shows the complete diff that would be pushed
         and creates nothing until the maintainer confirms that specific content is safe to publish.
 - [ ] The skill writes only to the working repository, and only as branches and pull requests;
@@ -93,7 +93,7 @@ As the maintainer of either repository,
 
 ### Proven on the Real Repositories
 
-- [ ] The skill alone has brought `justdavis` and `justdavis-private` into sync, in both directions.
+- [ ] The skill alone has brought `eddy` and `whitewater` into sync, in both directions.
 - [ ] The maintainer has recorded where the skill was slow, costly, or unreliable,
         so that the requirements that follow rest on evidence rather than on anticipation.
 
