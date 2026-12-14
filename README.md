@@ -1,4 +1,4 @@
-# Monorepo for [@justdavis-family](https://github.com/justdavis-family/)
+# Eddy: The Davis Family's Open Source Monorepo
 
 Welcome to this collection
   of small projects, home lab tooling, and other assorted experiments and resources.
@@ -7,7 +7,7 @@ This is all open sourced in the hope of sharing knowledge
 If you _do_ find something here particularly enlightening or useful,
   please consider giving the repository a **star** on GitHub
   and letting us know about it over in the
-  [discussions](https://github.com/justdavis-family/justdavis/discussions) section.
+  [discussions](https://github.com/karlmdavis/eddy/discussions) section.
 
 ## What's in Here?
 

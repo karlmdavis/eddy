@@ -7,11 +7,11 @@ The code and other resources here are open sourced in the hope of sharing knowle
 If you _do_ find something here particularly enlightening or useful,
   please consider giving it a **star** on GitHub
   and letting us know about it over in the
-  [discussions](https://github.com/justdavis-family/justdavis/discussions) section.
+  [discussions](https://github.com/karlmdavis/eddy/discussions) section.
 
 If you see something that is incorrect, or out of date, or otherwise needs improvement,
-  please consider documenting it in a [new issue](https://github.com/justdavis-family/justdavis/issues/new)
-  or submitting a correction in a [pull request](https://github.com/justdavis-family/justdavis/pulls).
+  please consider documenting it in a [new issue](https://github.com/karlmdavis/eddy/issues/new)
+  or submitting a correction in a [pull request](https://github.com/karlmdavis/eddy/pulls).
 The guidance below is intended to help you get started with that
   (and for our own reference).
 
@@ -30,8 +30,8 @@ Once mise is installed,
   and then you're ready to get started with development:
 
 ```bash
-git clone https://github.com/justdavis-family/justdavis.git justdavis.git
-cd justdavis.git
+git clone https://github.com/karlmdavis/eddy.git eddy.git
+cd eddy.git
 MISE_EXPERIMENTAL=1 mise run 'install:hooks'
 ```
 
@@ -115,5 +115,5 @@ In particular, the project's [**Engineering Principles**](design/engineering-pri
 
 If you encounter issues, you can either:
 
-- **Ask a Question**: [Discussions](https://github.com/justdavis-family/justdavis/discussions).
-- **Report an Issue**: [issues](https://github.com/justdavis-family/justdavis/issues).
+- **Ask a Question**: [Discussions](https://github.com/karlmdavis/eddy/discussions).
+- **Report an Issue**: [issues](https://github.com/karlmdavis/eddy/issues).

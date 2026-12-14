@@ -127,7 +127,7 @@ What broadly follows: real Focus parsing, then build-from-source packaging and d
 
 The authoritative, evolving breakdown — sequence, scope, and status — lives in the
   [delivery plan](../design/delivery-plans/2026-05-12-macos-focus-gopher.md) and the
-  [milestone tracking issues](https://github.com/justdavis-family/justdavis/issues?q=is%3Aissue+label%3Amilestone),
+  [milestone tracking issues](https://github.com/karlmdavis/eddy/issues?q=is%3Aissue+type%3AMilestone),
   not here, so this README doesn't drift.
 
 ## Contributing

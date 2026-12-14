@@ -43,7 +43,7 @@ It makes the vocabulary visible to anyone reading a PR list,
   and `label:docs` is a cleaner filter than searching title text.
 That duplication is only worth its cost once it is applied automatically,
   which is tracked in
-  [#34](https://github.com/justdavis-family/justdavis/issues/34);
+  [#34](https://github.com/karlmdavis/eddy/issues/34);
   until that lands, treat the label as best-effort rather than expected,
   and never let it contradict the title.
 

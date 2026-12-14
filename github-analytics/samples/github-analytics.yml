@@ -5,7 +5,7 @@ name: Collect GitHub Analytics
 #
 # Prerequisites:
 #   - A GitHub Personal Access Token (Classic) with `repo` scope.
-#     See the README for instructions: https://github.com/justdavis-family/justdavis/
+#     See the README for instructions: https://github.com/karlmdavis/eddy/
 #       blob/main/github-analytics/README.md#create-a-personal-access-token
 #   - The token stored as a repository secret named ANALYTICS_DATA_PAT
 #     under Settings → Secrets and variables → Actions.
@@ -38,7 +38,7 @@ jobs:
       - name: Checkout analytics tool
         uses: actions/checkout@v4
         with:
-          repository: justdavis-family/justdavis
+          repository: karlmdavis/eddy
           # Pin to a specific commit for reproducibility in production deployments,
           # e.g.: ref: abc1234
           ref: main
