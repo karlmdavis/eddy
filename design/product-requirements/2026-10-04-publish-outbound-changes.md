@@ -22,7 +22,7 @@ prs: []
 
 [Unattended Sync Proposals](2026-10-04-unattended-sync-proposals.md) ends with an approval request:
   a human in the *working repository* has looked at the complete diff of a change
-  to this `justdavis` monorepo's development process
+  to this `eddy` monorepo's development process
   and recorded that this exact content may go to the *counterpart repository*.
 This requirement carries the change the rest of the way.
 An approved change reaches the counterpart as something its maintainers review as real content,

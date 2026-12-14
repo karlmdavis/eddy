@@ -21,7 +21,7 @@ prs: []
 
 [Propose a Process Sync](2026-09-06-process-sync-proposal.md) and
   [Apply a Process Sync Proposal](2026-09-06-process-sync-apply.md)
-  keep this `justdavis` monorepo's development process in sync with the repositories that follow it,
+  keep this `eddy` monorepo's development process in sync with the repositories that follow it,
   but only when a maintainer remembers to run them.
 This requirement removes the remembering.
 A repository that follows the process — the *working repository* —

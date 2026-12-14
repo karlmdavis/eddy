@@ -20,7 +20,7 @@ An agent skill that a maintainer runs inside one repository — the *working rep
   pointed at a checkout of another — the *counterpart repository* —
   to find out how the two repositories' development-process content has diverged
   and what it would take to bring them to one current process.
-The development process in question is the one this `justdavis` monorepo defines
+The development process in question is the one this `eddy` monorepo defines
   — its `design/` directory and the document types, templates, and sequence described in
   [`design/README.md`](../README.md); the design-process skill; the agent rules that govern process;
   the pull-request and issue templates; the process-related workflows; and the engineering principles —

@@ -97,7 +97,7 @@ One-shot sessions in this worktree confirm it:
   a phrase from `CONTRIBUTING.md` and one from `design/README.md` are not.
 A scratch project with both path forms shows the file-relative form loads, in rules files too.
 *Verified locally.*
-The defect is tracked as [#44](https://github.com/justdavis-family/justdavis/issues/44).
+The defect is tracked as [#44](https://github.com/karlmdavis/eddy/issues/44).
 
 For this analysis the consequence is that the loading model constrains the design less than the
   requirements assumed.
@@ -383,7 +383,7 @@ A mesh would need a credential per pair and would multiply the finding-6 problem
    Followers pull from the public repository; the hub runs nothing and knows no follower;
      private repositories reach each other through it.
 7. **Two maintenance items precede the first implementation milestone:**
-     fix the `@`-imports ([#44](https://github.com/justdavis-family/justdavis/issues/44)),
+     fix the `@`-imports ([#44](https://github.com/karlmdavis/eddy/issues/44)),
      and change the public repository's admin bypass from "always" to "for pull requests only".
 
 Deferred to the engineering design:

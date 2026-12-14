@@ -20,7 +20,7 @@ prs: []
 
 ## Summary
 
-A repository that does not yet follow this `justdavis` monorepo's development process
+A repository that does not yet follow this `eddy` monorepo's development process
   starts following it, and stays in sync from then on.
 A repository that holds none of the process content yet does so through one pull request of its own.
 A repository that already holds some of it — an earlier copy, or its own version of parts —
