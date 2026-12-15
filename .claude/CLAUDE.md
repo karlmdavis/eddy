@@ -12,7 +12,7 @@ Use `CLAUDE.md` files to document general principles, workflows, and architectur
 
 ## What Is This Repository For?
 
-The `eddy.git` repository is an open source monorepo
+The `eddy` repository is an open source monorepo
   for the Davis family ([@karlmdavis](https://github.com/karlmdavis),
   [@webdavis](https://github.com/webdavis), & co).
 It consolidates open source projects to share infrastructure
