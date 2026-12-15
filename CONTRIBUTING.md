@@ -30,8 +30,8 @@ Once mise is installed,
   and then you're ready to get started with development:
 
 ```bash
-git clone https://github.com/karlmdavis/eddy.git eddy.git
-cd eddy.git
+git clone https://github.com/karlmdavis/eddy.git eddy
+cd eddy
 MISE_EXPERIMENTAL=1 mise run 'install:hooks'
 ```
 
